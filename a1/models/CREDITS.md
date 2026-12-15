@@ -21,6 +21,6 @@ These files are NASA 3D Resources models. NASA’s media guidelines say this mat
 |---|---|---|
 | ingenuity.glb | https://science.nasa.gov/3d-resources/ingenuity-mars-helicopter/ | Scaled so the height is 0.49 m, the height on the NASA fact sheet. |
 | hubble.glb | https://science.nasa.gov/3d-resources/hubble-space-telescope-a/ | Scaled so the longest side is 13.2 m, the length NASA lists. Source credit on the NASA page: DigitalSpace Corporation. |
-| webb.glb | https://science.nasa.gov/3d-resources/james-webb-space-telescope-a/ | Scaled so the longest side is 21.2 m, the sunshield length NASA lists (21.197 m). |
+| webb.glb | https://science.nasa.gov/3d-resources/james-webb-space-telescope-a/ | Scaled so the longest side is 21.2 m, the sunshield length NASA lists (21.197 m). Mesh merging keeps draw calls low for FPS. |
 
 The Draco decoder in `public/draco/` is part of three.js and is only there so these compressed models can open.
